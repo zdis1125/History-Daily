@@ -2,7 +2,8 @@ name: Daily RDS Update
 
 on:
  schedule:
- - cron: '14 1 * * *'
+ - cron: '14 3 * * *'
+   timezone: 'America/New_York'
  workflow_dispatch:
 
 jobs:
